@@ -1,0 +1,191 @@
+{
+  "primary_metric": "hit@5",
+  "primary_score": 0.9655,
+  "primary_ci_95": [
+    0.9615,
+    0.9693
+  ],
+  "breakdowns": {
+    "all": {
+      "count": 8079,
+      "metrics": {
+        "hit@1": 0.7385,
+        "hit@3": 0.9146,
+        "hit@5": 0.9655,
+        "hit@10": 0.9936,
+        "frac_recall@1": 0.6635,
+        "frac_recall@3": 0.8621,
+        "frac_recall@5": 0.9332,
+        "frac_recall@10": 0.9834,
+        "mrr": 0.8345
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9615,
+          0.9693
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "count": 5277,
+      "metrics": {
+        "hit@1": 0.6871,
+        "hit@3": 0.8804,
+        "hit@5": 0.9471,
+        "hit@10": 0.9901,
+        "frac_recall@1": 0.6059,
+        "frac_recall@3": 0.8087,
+        "frac_recall@5": 0.8977,
+        "frac_recall@10": 0.9746,
+        "mrr": 0.7961
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9409,
+          0.953
+        ]
+      }
+    },
+    "bucket_6_20": {
+      "count": 4787,
+      "metrics": {
+        "hit@1": 0.6973,
+        "hit@3": 0.8928,
+        "hit@5": 0.9576,
+        "hit@10": 0.9937,
+        "frac_recall@1": 0.6157,
+        "frac_recall@3": 0.8221,
+        "frac_recall@5": 0.9109,
+        "frac_recall@10": 0.982,
+        "mrr": 0.8059
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9522,
+          0.963
+        ]
+      }
+    },
+    "label_supports": {
+      "count": 4102,
+      "metrics": {
+        "hit@1": 0.7613,
+        "hit@3": 0.9259,
+        "hit@5": 0.9712,
+        "hit@10": 0.9941,
+        "frac_recall@1": 0.6908,
+        "frac_recall@3": 0.8778,
+        "frac_recall@5": 0.9424,
+        "frac_recall@10": 0.985,
+        "mrr": 0.8499
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9664,
+          0.9766
+        ]
+      }
+    },
+    "multi_page_false": {
+      "count": 5772,
+      "metrics": {
+        "hit@1": 0.7779,
+        "hit@3": 0.9331,
+        "hit@5": 0.9752,
+        "hit@10": 0.9965,
+        "frac_recall@1": 0.7094,
+        "frac_recall@3": 0.8866,
+        "frac_recall@5": 0.9474,
+        "frac_recall@10": 0.988,
+        "mrr": 0.8617
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9711,
+          0.979
+        ]
+      }
+    },
+    "label_refutes": {
+      "count": 3977,
+      "metrics": {
+        "hit@1": 0.7149,
+        "hit@3": 0.9029,
+        "hit@5": 0.9595,
+        "hit@10": 0.993,
+        "frac_recall@1": 0.6353,
+        "frac_recall@3": 0.8458,
+        "frac_recall@5": 0.9236,
+        "frac_recall@10": 0.9818,
+        "mrr": 0.8186
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9535,
+          0.9653
+        ]
+      }
+    },
+    "multi_page_true": {
+      "count": 2307,
+      "metrics": {
+        "hit@1": 0.6398,
+        "hit@3": 0.8682,
+        "hit@5": 0.941,
+        "hit@10": 0.9861,
+        "frac_recall@1": 0.5484,
+        "frac_recall@3": 0.8007,
+        "frac_recall@5": 0.8976,
+        "frac_recall@10": 0.972,
+        "mrr": 0.7663
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9311,
+          0.9506
+        ]
+      }
+    },
+    "bucket_21_50": {
+      "count": 490,
+      "metrics": {
+        "hit@1": 0.5878,
+        "hit@3": 0.7592,
+        "hit@5": 0.8449,
+        "hit@10": 0.9551,
+        "frac_recall@1": 0.5101,
+        "frac_recall@3": 0.6776,
+        "frac_recall@5": 0.7688,
+        "frac_recall@10": 0.9026,
+        "mrr": 0.6998
+      },
+      "ci_95": {
+        "hit@5": [
+          0.8102,
+          0.8776
+        ]
+      }
+    },
+    "bucket_le_5": {
+      "count": 2802,
+      "metrics": {
+        "hit@1": 0.8351,
+        "hit@3": 0.9789,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.7719,
+        "frac_recall@3": 0.9626,
+        "frac_recall@5": 1.0,
+        "frac_recall@10": 1.0,
+        "mrr": 0.9069
+      },
+      "ci_95": {
+        "hit@5": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "method": "TF-IDF (1-2 Gram)"
+}

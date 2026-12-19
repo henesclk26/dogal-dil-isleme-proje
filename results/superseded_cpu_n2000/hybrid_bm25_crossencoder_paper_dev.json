@@ -1,0 +1,193 @@
+{
+  "primary_metric": "hit@5",
+  "primary_score": 0.9845,
+  "primary_ci_95": [
+    0.9795,
+    0.99
+  ],
+  "breakdowns": {
+    "all": {
+      "count": 2000,
+      "metrics": {
+        "hit@1": 0.761,
+        "hit@3": 0.9575,
+        "hit@5": 0.9845,
+        "hit@10": 0.998,
+        "frac_recall@1": 0.6757,
+        "frac_recall@3": 0.9071,
+        "frac_recall@5": 0.955,
+        "frac_recall@10": 0.99,
+        "mrr": 0.8591
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9795,
+          0.99
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "count": 1292,
+      "metrics": {
+        "hit@1": 0.7384,
+        "hit@3": 0.9389,
+        "hit@5": 0.976,
+        "hit@10": 0.9969,
+        "frac_recall@1": 0.6449,
+        "frac_recall@3": 0.8685,
+        "frac_recall@5": 0.9303,
+        "frac_recall@10": 0.9844,
+        "mrr": 0.8406
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9675,
+          0.9837
+        ]
+      }
+    },
+    "bucket_6_20": {
+      "count": 1157,
+      "metrics": {
+        "hit@1": 0.7433,
+        "hit@3": 0.9455,
+        "hit@5": 0.9793,
+        "hit@10": 0.9974,
+        "frac_recall@1": 0.6515,
+        "frac_recall@3": 0.8799,
+        "frac_recall@5": 0.939,
+        "frac_recall@10": 0.9904,
+        "mrr": 0.8452
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9715,
+          0.987
+        ]
+      }
+    },
+    "label_refutes": {
+      "count": 966,
+      "metrics": {
+        "hit@1": 0.7288,
+        "hit@3": 0.9441,
+        "hit@5": 0.9803,
+        "hit@10": 0.9969,
+        "frac_recall@1": 0.6339,
+        "frac_recall@3": 0.8903,
+        "frac_recall@5": 0.95,
+        "frac_recall@10": 0.9899,
+        "mrr": 0.8372
+      },
+      "ci_95": {
+        "hit@5": [
+          0.971,
+          0.9886
+        ]
+      }
+    },
+    "multi_page_false": {
+      "count": 1415,
+      "metrics": {
+        "hit@1": 0.7894,
+        "hit@3": 0.9696,
+        "hit@5": 0.9915,
+        "hit@10": 0.9986,
+        "frac_recall@1": 0.7096,
+        "frac_recall@3": 0.9231,
+        "frac_recall@5": 0.9657,
+        "frac_recall@10": 0.9911,
+        "mrr": 0.8783
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9866,
+          0.9958
+        ]
+      }
+    },
+    "bucket_21_50": {
+      "count": 135,
+      "metrics": {
+        "hit@1": 0.6963,
+        "hit@3": 0.8815,
+        "hit@5": 0.9481,
+        "hit@10": 0.9926,
+        "frac_recall@1": 0.5877,
+        "frac_recall@3": 0.7709,
+        "frac_recall@5": 0.8562,
+        "frac_recall@10": 0.933,
+        "mrr": 0.8008
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9111,
+          0.978
+        ]
+      }
+    },
+    "label_supports": {
+      "count": 1034,
+      "metrics": {
+        "hit@1": 0.7911,
+        "hit@3": 0.97,
+        "hit@5": 0.9884,
+        "hit@10": 0.999,
+        "frac_recall@1": 0.7148,
+        "frac_recall@3": 0.9227,
+        "frac_recall@5": 0.9596,
+        "frac_recall@10": 0.99,
+        "mrr": 0.8795
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9816,
+          0.9942
+        ]
+      }
+    },
+    "multi_page_true": {
+      "count": 585,
+      "metrics": {
+        "hit@1": 0.6923,
+        "hit@3": 0.9282,
+        "hit@5": 0.9675,
+        "hit@10": 0.9966,
+        "frac_recall@1": 0.5938,
+        "frac_recall@3": 0.8683,
+        "frac_recall@5": 0.9292,
+        "frac_recall@10": 0.9871,
+        "mrr": 0.8126
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9521,
+          0.9812
+        ]
+      }
+    },
+    "bucket_le_5": {
+      "count": 708,
+      "metrics": {
+        "hit@1": 0.8023,
+        "hit@3": 0.9915,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.732,
+        "frac_recall@3": 0.9774,
+        "frac_recall@5": 1.0,
+        "frac_recall@10": 1.0,
+        "mrr": 0.8929
+      },
+      "ci_95": {
+        "hit@5": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "method": "Hibrit (BM25 + Cross-Encoder RRF k=60) [N=2000]",
+  "runtime_seconds": "<1",
+  "hardware": "CPU (Yerel)"
+}

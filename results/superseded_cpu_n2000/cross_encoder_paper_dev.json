@@ -1,0 +1,193 @@
+{
+  "primary_metric": "hit@5",
+  "primary_score": 0.972,
+  "primary_ci_95": [
+    0.9645,
+    0.9785
+  ],
+  "breakdowns": {
+    "all": {
+      "count": 2000,
+      "metrics": {
+        "hit@1": 0.753,
+        "hit@3": 0.9345,
+        "hit@5": 0.972,
+        "hit@10": 0.9995,
+        "frac_recall@1": 0.6632,
+        "frac_recall@3": 0.8848,
+        "frac_recall@5": 0.9417,
+        "frac_recall@10": 0.9898,
+        "mrr": 0.8468
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9645,
+          0.9785
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "count": 1292,
+      "metrics": {
+        "hit@1": 0.726,
+        "hit@3": 0.904,
+        "hit@5": 0.9567,
+        "hit@10": 0.9992,
+        "frac_recall@1": 0.6266,
+        "frac_recall@3": 0.8335,
+        "frac_recall@5": 0.9098,
+        "frac_recall@10": 0.9842,
+        "mrr": 0.8229
+      },
+      "ci_95": {
+        "hit@5": [
+          0.945,
+          0.9675
+        ]
+      }
+    },
+    "bucket_6_20": {
+      "count": 1157,
+      "metrics": {
+        "hit@1": 0.7226,
+        "hit@3": 0.9049,
+        "hit@5": 0.962,
+        "hit@10": 0.9991,
+        "frac_recall@1": 0.6264,
+        "frac_recall@3": 0.8378,
+        "frac_recall@5": 0.9194,
+        "frac_recall@10": 0.9896,
+        "mrr": 0.8217
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9516,
+          0.9715
+        ]
+      }
+    },
+    "label_refutes": {
+      "count": 966,
+      "metrics": {
+        "hit@1": 0.734,
+        "hit@3": 0.9193,
+        "hit@5": 0.9648,
+        "hit@10": 0.999,
+        "frac_recall@1": 0.6355,
+        "frac_recall@3": 0.8651,
+        "frac_recall@5": 0.9322,
+        "frac_recall@10": 0.9895,
+        "mrr": 0.8311
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9534,
+          0.9762
+        ]
+      }
+    },
+    "multi_page_false": {
+      "count": 1415,
+      "metrics": {
+        "hit@1": 0.7979,
+        "hit@3": 0.9484,
+        "hit@5": 0.9781,
+        "hit@10": 0.9993,
+        "frac_recall@1": 0.713,
+        "frac_recall@3": 0.9027,
+        "frac_recall@5": 0.9515,
+        "frac_recall@10": 0.9904,
+        "mrr": 0.8754
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9703,
+          0.9852
+        ]
+      }
+    },
+    "bucket_21_50": {
+      "count": 135,
+      "metrics": {
+        "hit@1": 0.7556,
+        "hit@3": 0.8963,
+        "hit@5": 0.9111,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.6284,
+        "frac_recall@3": 0.7962,
+        "frac_recall@5": 0.8278,
+        "frac_recall@10": 0.9379,
+        "mrr": 0.8333
+      },
+      "ci_95": {
+        "hit@5": [
+          0.8593,
+          0.9556
+        ]
+      }
+    },
+    "label_supports": {
+      "count": 1034,
+      "metrics": {
+        "hit@1": 0.7708,
+        "hit@3": 0.9487,
+        "hit@5": 0.9787,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.689,
+        "frac_recall@3": 0.9032,
+        "frac_recall@5": 0.9507,
+        "frac_recall@10": 0.9901,
+        "mrr": 0.8614
+      },
+      "ci_95": {
+        "hit@5": [
+          0.97,
+          0.9874
+        ]
+      }
+    },
+    "multi_page_true": {
+      "count": 585,
+      "metrics": {
+        "hit@1": 0.6444,
+        "hit@3": 0.9009,
+        "hit@5": 0.9573,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.5428,
+        "frac_recall@3": 0.8415,
+        "frac_recall@5": 0.9181,
+        "frac_recall@10": 0.9883,
+        "mrr": 0.7776
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9385,
+          0.9726
+        ]
+      }
+    },
+    "bucket_le_5": {
+      "count": 708,
+      "metrics": {
+        "hit@1": 0.8023,
+        "hit@3": 0.9901,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.7298,
+        "frac_recall@3": 0.9784,
+        "frac_recall@5": 1.0,
+        "frac_recall@10": 1.0,
+        "mrr": 0.8903
+      },
+      "ci_95": {
+        "hit@5": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "runtime_seconds": 237.99,
+  "hardware": "CPU (Yerel)"
+}

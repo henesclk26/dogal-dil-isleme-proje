@@ -1,0 +1,222 @@
+{
+  "primary_metric": "hit@5",
+  "primary_score": 0.9965,
+  "primary_ci_95": [
+    0.9953,
+    0.9978
+  ],
+  "breakdowns": {
+    "all": {
+      "count": 8079,
+      "metrics": {
+        "hit@1": 0.9319,
+        "hit@3": 0.9896,
+        "hit@5": 0.9965,
+        "hit@10": 0.9995,
+        "frac_recall@1": 0.8389,
+        "frac_recall@3": 0.9538,
+        "frac_recall@5": 0.9788,
+        "frac_recall@10": 0.9952,
+        "mrr": 0.9612
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9953,
+          0.9978
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "count": 5277,
+      "metrics": {
+        "hit@1": 0.9191,
+        "hit@3": 0.985,
+        "hit@5": 0.9947,
+        "hit@10": 0.9992,
+        "frac_recall@1": 0.8137,
+        "frac_recall@3": 0.9345,
+        "frac_recall@5": 0.9675,
+        "frac_recall@10": 0.9926,
+        "mrr": 0.953
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9924,
+          0.9966
+        ]
+      }
+    },
+    "bucket_6_20": {
+      "count": 4787,
+      "metrics": {
+        "hit@1": 0.9227,
+        "hit@3": 0.9866,
+        "hit@5": 0.9954,
+        "hit@10": 0.9992,
+        "frac_recall@1": 0.8186,
+        "frac_recall@3": 0.9378,
+        "frac_recall@5": 0.9704,
+        "frac_recall@10": 0.9941,
+        "mrr": 0.9554
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9935,
+          0.9973
+        ]
+      }
+    },
+    "label_supports": {
+      "count": 4102,
+      "metrics": {
+        "hit@1": 0.9478,
+        "hit@3": 0.9927,
+        "hit@5": 0.9983,
+        "hit@10": 0.9993,
+        "frac_recall@1": 0.8594,
+        "frac_recall@3": 0.961,
+        "frac_recall@5": 0.9835,
+        "frac_recall@10": 0.9958,
+        "mrr": 0.9704
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9971,
+          0.9995
+        ]
+      }
+    },
+    "multi_page_false": {
+      "count": 5772,
+      "metrics": {
+        "hit@1": 0.942,
+        "hit@3": 0.9912,
+        "hit@5": 0.9969,
+        "hit@10": 0.9998,
+        "frac_recall@1": 0.8566,
+        "frac_recall@3": 0.9611,
+        "frac_recall@5": 0.9838,
+        "frac_recall@10": 0.9967,
+        "mrr": 0.9671
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9955,
+          0.9983
+        ]
+      }
+    },
+    "label_refutes": {
+      "count": 3977,
+      "metrics": {
+        "hit@1": 0.9155,
+        "hit@3": 0.9864,
+        "hit@5": 0.9947,
+        "hit@10": 0.9997,
+        "frac_recall@1": 0.8179,
+        "frac_recall@3": 0.9464,
+        "frac_recall@5": 0.974,
+        "frac_recall@10": 0.9945,
+        "mrr": 0.9517
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9925,
+          0.997
+        ]
+      }
+    },
+    "multi_page_true": {
+      "count": 2307,
+      "metrics": {
+        "hit@1": 0.9068,
+        "hit@3": 0.9857,
+        "hit@5": 0.9957,
+        "hit@10": 0.9987,
+        "frac_recall@1": 0.7947,
+        "frac_recall@3": 0.9355,
+        "frac_recall@5": 0.9663,
+        "frac_recall@10": 0.9914,
+        "mrr": 0.9464
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9926,
+          0.9983
+        ]
+      }
+    },
+    "bucket_21_50": {
+      "count": 490,
+      "metrics": {
+        "hit@1": 0.8837,
+        "hit@3": 0.9694,
+        "hit@5": 0.9878,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.7659,
+        "frac_recall@3": 0.9022,
+        "frac_recall@5": 0.9396,
+        "frac_recall@10": 0.9779,
+        "mrr": 0.9291
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9776,
+          0.9959
+        ]
+      }
+    },
+    "bucket_le_5": {
+      "count": 2802,
+      "metrics": {
+        "hit@1": 0.9561,
+        "hit@3": 0.9982,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.8864,
+        "frac_recall@3": 0.9902,
+        "frac_recall@5": 1.0,
+        "frac_recall@10": 1.0,
+        "mrr": 0.9767
+      },
+      "ci_95": {
+        "hit@5": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "method": "İnce ayarlı cross-encoder (prefix_all)",
+  "model_dir": "C:\\fever_models\\prefix_all",
+  "inference_seconds": 15.1,
+  "train_meta": {
+    "run_name": "prefix_all",
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "n_claims": 0,
+    "train_pairs": 132940,
+    "val_pairs": 3000,
+    "examples": 746480,
+    "positives": 193394,
+    "neg_per_pos": 4,
+    "epochs": 1,
+    "lr": 2e-05,
+    "batch_size": 32,
+    "max_len": 256,
+    "warmup": 0.1,
+    "prefix_title": true,
+    "seed": 42,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.2466,
+        "val_hit@5": 0.998,
+        "val_hit@1": 0.9343,
+        "val_mrr": 0.9628
+      }
+    ],
+    "train_seconds": 786.1,
+    "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch_version": "2.15.0+cu132"
+  }
+}

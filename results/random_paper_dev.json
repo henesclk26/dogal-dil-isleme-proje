@@ -1,0 +1,75 @@
+{
+  "method": "random",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "primary_metric": "hit@5",
+  "primary_score": 0.7048,
+  "primary_std": 0.0024,
+  "primary_ci_95": [
+    0.6947,
+    0.7149
+  ],
+  "breakdowns": {
+    "all": {
+      "metrics": {
+        "hit@1": 0.2312,
+        "hit@1_std": 0.0042,
+        "hit@3": 0.5288,
+        "hit@3_std": 0.0036,
+        "hit@5": 0.7048,
+        "hit@5_std": 0.0024,
+        "hit@10": 0.9006,
+        "hit@10_std": 0.0022,
+        "frac_recall@1": 0.1861,
+        "frac_recall@1_std": 0.0031,
+        "frac_recall@3": 0.4783,
+        "frac_recall@3_std": 0.0036,
+        "frac_recall@5": 0.6642,
+        "frac_recall@5_std": 0.0024,
+        "frac_recall@10": 0.8821,
+        "frac_recall@10_std": 0.0022,
+        "mrr": 0.4326,
+        "mrr_std": 0.0031
+      },
+      "ci_95": {
+        "hit@5": [
+          0.6947,
+          0.7149
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "metrics": {
+        "hit@1": 0.1394,
+        "hit@1_std": 0.0062,
+        "hit@3": 0.3591,
+        "hit@3_std": 0.0049,
+        "hit@5": 0.5482,
+        "hit@5_std": 0.0038,
+        "hit@10": 0.8478,
+        "hit@10_std": 0.0034,
+        "frac_recall@1": 0.0983,
+        "frac_recall@1_std": 0.0045,
+        "frac_recall@3": 0.2942,
+        "frac_recall@3_std": 0.0054,
+        "frac_recall@5": 0.486,
+        "frac_recall@5_std": 0.0036,
+        "frac_recall@10": 0.8196,
+        "frac_recall@10_std": 0.0034,
+        "mrr": 0.3262,
+        "mrr_std": 0.0047
+      },
+      "ci_95": {
+        "hit@5": [
+          0.5346,
+          0.5615
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "primary_metric": "hit@5",
+  "primary_score": 0.9792,
+  "primary_ci_95": [
+    0.976,
+    0.9822
+  ],
+  "breakdowns": {
+    "all": {
+      "count": 8079,
+      "metrics": {
+        "hit@1": 0.7461,
+        "hit@3": 0.9464,
+        "hit@5": 0.9792,
+        "hit@10": 0.9959,
+        "frac_recall@1": 0.6668,
+        "frac_recall@3": 0.8952,
+        "frac_recall@5": 0.9495,
+        "frac_recall@10": 0.9875,
+        "mrr": 0.8481
+      },
+      "ci_95": {
+        "hit@5": [
+          0.976,
+          0.9822
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "count": 5277,
+      "metrics": {
+        "hit@1": 0.7144,
+        "hit@3": 0.9236,
+        "hit@5": 0.9682,
+        "hit@10": 0.9937,
+        "frac_recall@1": 0.6268,
+        "frac_recall@3": 0.854,
+        "frac_recall@5": 0.9228,
+        "frac_recall@10": 0.9809,
+        "mrr": 0.8227
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9632,
+          0.9727
+        ]
+      }
+    },
+    "bucket_6_20": {
+      "count": 4787,
+      "metrics": {
+        "hit@1": 0.7184,
+        "hit@3": 0.9296,
+        "hit@5": 0.9724,
+        "hit@10": 0.9964,
+        "frac_recall@1": 0.631,
+        "frac_recall@3": 0.862,
+        "frac_recall@5": 0.9302,
+        "frac_recall@10": 0.9872,
+        "mrr": 0.8271
+      },
+      "ci_95": {
+        "hit@5": [
+          0.968,
+          0.977
+        ]
+      }
+    },
+    "label_supports": {
+      "count": 4102,
+      "metrics": {
+        "hit@1": 0.7662,
+        "hit@3": 0.9542,
+        "hit@5": 0.9839,
+        "hit@10": 0.9968,
+        "frac_recall@1": 0.6921,
+        "frac_recall@3": 0.9067,
+        "frac_recall@5": 0.9581,
+        "frac_recall@10": 0.9898,
+        "mrr": 0.8618
+      },
+      "ci_95": {
+        "hit@5": [
+          0.98,
+          0.9876
+        ]
+      }
+    },
+    "multi_page_false": {
+      "count": 5772,
+      "metrics": {
+        "hit@1": 0.7793,
+        "hit@3": 0.9608,
+        "hit@5": 0.9867,
+        "hit@10": 0.9974,
+        "frac_recall@1": 0.7058,
+        "frac_recall@3": 0.9153,
+        "frac_recall@5": 0.9614,
+        "frac_recall@10": 0.9904,
+        "mrr": 0.8706
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9835,
+          0.9898
+        ]
+      }
+    },
+    "label_refutes": {
+      "count": 3977,
+      "metrics": {
+        "hit@1": 0.7254,
+        "hit@3": 0.9384,
+        "hit@5": 0.9744,
+        "hit@10": 0.995,
+        "frac_recall@1": 0.6407,
+        "frac_recall@3": 0.8833,
+        "frac_recall@5": 0.9407,
+        "frac_recall@10": 0.9851,
+        "mrr": 0.834
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9693,
+          0.9794
+        ]
+      }
+    },
+    "multi_page_true": {
+      "count": 2307,
+      "metrics": {
+        "hit@1": 0.6632,
+        "hit@3": 0.9103,
+        "hit@5": 0.9606,
+        "hit@10": 0.9922,
+        "frac_recall@1": 0.569,
+        "frac_recall@3": 0.845,
+        "frac_recall@5": 0.9198,
+        "frac_recall@10": 0.9803,
+        "mrr": 0.7919
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9523,
+          0.9688
+        ]
+      }
+    },
+    "bucket_21_50": {
+      "count": 490,
+      "metrics": {
+        "hit@1": 0.6755,
+        "hit@3": 0.8653,
+        "hit@5": 0.9265,
+        "hit@10": 0.9673,
+        "frac_recall@1": 0.5856,
+        "frac_recall@3": 0.7754,
+        "frac_recall@5": 0.8504,
+        "frac_recall@10": 0.9189,
+        "mrr": 0.7796
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9041,
+          0.9469
+        ]
+      }
+    },
+    "bucket_le_5": {
+      "count": 2802,
+      "metrics": {
+        "hit@1": 0.8059,
+        "hit@3": 0.9893,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.7422,
+        "frac_recall@3": 0.9729,
+        "frac_recall@5": 1.0,
+        "frac_recall@10": 1.0,
+        "mrr": 0.8959
+      },
+      "ci_95": {
+        "hit@5": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "method": "Hibrit (BM25 + Cross-Encoder RRF k=60) [N=8079]",
+  "runtime_seconds": "<1",
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

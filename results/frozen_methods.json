@@ -1,0 +1,19 @@
+{
+  "_not": "Tüm ayarlar paper_dev üzerinde seçildi (baselines_dev.md, dense_dev.md, finetune_dev.md). paper_test'ten önce donduruldu: 2026-11-19.",
+  "random": {"seeds": [42, 43, 44, 45, 46]},
+  "tfidf": {"ngram_range": [1, 2], "sublinear_tf": true},
+  "bm25": {"k1": 0.9, "b": 0.5},
+  "bi_encoder": {"model": "sentence-transformers/all-MiniLM-L6-v2", "prefix_title": true},
+  "cross_encoder_zeroshot": {"model": "cross-encoder/ms-marco-MiniLM-L-6-v2", "prefix_title": false},
+  "cross_encoder_finetuned": {"model_dir": "C:/fever_models/prefix_all", "prefix_title": true},
+  "rrf_k": 60,
+  "hybrids": {
+    "hybrid_bm25_bi": ["bm25", "bi_encoder"],
+    "hybrid_bm25_ce_zs": ["bm25", "ce_zeroshot"],
+    "hybrid_bm25_ce_ft": ["bm25", "ce_finetuned"]
+  },
+  "comparisons": [
+    ["ce_finetuned", "bm25"], ["ce_finetuned", "ce_zeroshot"], ["ce_finetuned", "lead"],
+    ["ce_zeroshot", "bm25"], ["bm25", "tfidf"], ["hybrid_bm25_ce_ft", "ce_finetuned"], ["hybrid_bm25_bi", "bm25"]
+  ]
+}

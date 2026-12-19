@@ -1,0 +1,13 @@
+# Doğal Dil İşleme Dönem Projesi Bağımlılıkları (Python 3.14.2 ile test edilen sürümler)
+# CUDA'lı PyTorch için: pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cu132
+numpy==2.5.5
+scikit-learn==1.9.1
+rank-bm25==0.2.2
+torch==2.15.0
+transformers==5.23.0
+sentence-transformers==6.3.0
+tqdm==4.70.1
+pandas==3.1.1
+matplotlib==3.11.2
+gradio==6.32.0
+pytest==9.2.0

@@ -1,0 +1,193 @@
+{
+  "primary_metric": "hit@5",
+  "primary_score": 0.94,
+  "primary_ci_95": [
+    0.9353,
+    0.9448
+  ],
+  "breakdowns": {
+    "all": {
+      "count": 8079,
+      "metrics": {
+        "hit@1": 0.6064,
+        "hit@3": 0.8599,
+        "hit@5": 0.94,
+        "hit@10": 0.99,
+        "frac_recall@1": 0.5315,
+        "frac_recall@3": 0.8069,
+        "frac_recall@5": 0.9065,
+        "frac_recall@10": 0.9796,
+        "mrr": 0.7455
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9353,
+          0.9448
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "count": 5277,
+      "metrics": {
+        "hit@1": 0.5514,
+        "hit@3": 0.8006,
+        "hit@5": 0.9081,
+        "hit@10": 0.9847,
+        "frac_recall@1": 0.4704,
+        "frac_recall@3": 0.7287,
+        "frac_recall@5": 0.8568,
+        "frac_recall@10": 0.9688,
+        "mrr": 0.6975
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9009,
+          0.9153
+        ]
+      }
+    },
+    "bucket_6_20": {
+      "count": 4787,
+      "metrics": {
+        "hit@1": 0.5569,
+        "hit@3": 0.8055,
+        "hit@5": 0.9169,
+        "hit@10": 0.99,
+        "frac_recall@1": 0.4761,
+        "frac_recall@3": 0.7353,
+        "frac_recall@5": 0.8684,
+        "frac_recall@10": 0.978,
+        "mrr": 0.7029
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9091,
+          0.9244
+        ]
+      }
+    },
+    "label_supports": {
+      "count": 4102,
+      "metrics": {
+        "hit@1": 0.5943,
+        "hit@3": 0.8542,
+        "hit@5": 0.9356,
+        "hit@10": 0.991,
+        "frac_recall@1": 0.5254,
+        "frac_recall@3": 0.8063,
+        "frac_recall@5": 0.9056,
+        "frac_recall@10": 0.9824,
+        "mrr": 0.7374
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9278,
+          0.9427
+        ]
+      }
+    },
+    "multi_page_false": {
+      "count": 5772,
+      "metrics": {
+        "hit@1": 0.6642,
+        "hit@3": 0.8924,
+        "hit@5": 0.9582,
+        "hit@10": 0.9936,
+        "frac_recall@1": 0.5953,
+        "frac_recall@3": 0.8451,
+        "frac_recall@5": 0.9288,
+        "frac_recall@10": 0.9849,
+        "mrr": 0.7877
+      },
+      "ci_95": {
+        "hit@5": [
+          0.953,
+          0.9634
+        ]
+      }
+    },
+    "label_refutes": {
+      "count": 3977,
+      "metrics": {
+        "hit@1": 0.6188,
+        "hit@3": 0.8657,
+        "hit@5": 0.9444,
+        "hit@10": 0.9889,
+        "frac_recall@1": 0.5379,
+        "frac_recall@3": 0.8076,
+        "frac_recall@5": 0.9074,
+        "frac_recall@10": 0.9768,
+        "mrr": 0.7538
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9371,
+          0.9522
+        ]
+      }
+    },
+    "multi_page_true": {
+      "count": 2307,
+      "metrics": {
+        "hit@1": 0.4616,
+        "hit@3": 0.7785,
+        "hit@5": 0.8942,
+        "hit@10": 0.9809,
+        "frac_recall@1": 0.3719,
+        "frac_recall@3": 0.7115,
+        "frac_recall@5": 0.8508,
+        "frac_recall@10": 0.9665,
+        "mrr": 0.6398
+      },
+      "ci_95": {
+        "hit@5": [
+          0.8812,
+          0.9068
+        ]
+      }
+    },
+    "bucket_21_50": {
+      "count": 490,
+      "metrics": {
+        "hit@1": 0.498,
+        "hit@3": 0.7531,
+        "hit@5": 0.8224,
+        "hit@10": 0.9327,
+        "frac_recall@1": 0.4143,
+        "frac_recall@3": 0.6647,
+        "frac_recall@5": 0.7437,
+        "frac_recall@10": 0.8785,
+        "mrr": 0.6451
+      },
+      "ci_95": {
+        "hit@5": [
+          0.7878,
+          0.8551
+        ]
+      }
+    },
+    "bucket_le_5": {
+      "count": 2802,
+      "metrics": {
+        "hit@1": 0.7099,
+        "hit@3": 0.9714,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.6467,
+        "frac_recall@3": 0.9543,
+        "frac_recall@5": 1.0,
+        "frac_recall@10": 1.0,
+        "mrr": 0.8358
+      },
+      "ci_95": {
+        "hit@5": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "model_id": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+  "runtime_seconds": 20.33,
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

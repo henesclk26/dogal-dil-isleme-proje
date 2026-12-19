@@ -1,0 +1,222 @@
+{
+  "primary_metric": "hit@5",
+  "primary_score": 0.9922,
+  "primary_ci_95": [
+    0.99,
+    0.9939
+  ],
+  "breakdowns": {
+    "all": {
+      "count": 8079,
+      "metrics": {
+        "hit@1": 0.8792,
+        "hit@3": 0.9776,
+        "hit@5": 0.9922,
+        "hit@10": 0.9985,
+        "frac_recall@1": 0.7889,
+        "frac_recall@3": 0.9382,
+        "frac_recall@5": 0.9713,
+        "frac_recall@10": 0.9927,
+        "mrr": 0.9291
+      },
+      "ci_95": {
+        "hit@5": [
+          0.99,
+          0.9939
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "count": 5277,
+      "metrics": {
+        "hit@1": 0.8575,
+        "hit@3": 0.9676,
+        "hit@5": 0.9881,
+        "hit@10": 0.9977,
+        "frac_recall@1": 0.7558,
+        "frac_recall@3": 0.9123,
+        "frac_recall@5": 0.9561,
+        "frac_recall@10": 0.9888,
+        "mrr": 0.9142
+      },
+      "ci_95": {
+        "hit@5": [
+          0.985,
+          0.9909
+        ]
+      }
+    },
+    "bucket_6_20": {
+      "count": 4787,
+      "metrics": {
+        "hit@1": 0.8613,
+        "hit@3": 0.971,
+        "hit@5": 0.9902,
+        "hit@10": 0.9985,
+        "frac_recall@1": 0.7606,
+        "frac_recall@3": 0.9178,
+        "frac_recall@5": 0.9608,
+        "frac_recall@10": 0.9922,
+        "mrr": 0.9174
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9873,
+          0.9931
+        ]
+      }
+    },
+    "label_supports": {
+      "count": 4102,
+      "metrics": {
+        "hit@1": 0.9013,
+        "hit@3": 0.9844,
+        "hit@5": 0.9954,
+        "hit@10": 0.999,
+        "frac_recall@1": 0.8143,
+        "frac_recall@3": 0.9507,
+        "frac_recall@5": 0.9782,
+        "frac_recall@10": 0.9955,
+        "mrr": 0.9427
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9932,
+          0.9976
+        ]
+      }
+    },
+    "multi_page_false": {
+      "count": 5772,
+      "metrics": {
+        "hit@1": 0.9148,
+        "hit@3": 0.9879,
+        "hit@5": 0.9948,
+        "hit@10": 0.9988,
+        "frac_recall@1": 0.8312,
+        "frac_recall@3": 0.9544,
+        "frac_recall@5": 0.9784,
+        "frac_recall@10": 0.9943,
+        "mrr": 0.9509
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9929,
+          0.9965
+        ]
+      }
+    },
+    "label_refutes": {
+      "count": 3977,
+      "metrics": {
+        "hit@1": 0.8564,
+        "hit@3": 0.9706,
+        "hit@5": 0.9889,
+        "hit@10": 0.998,
+        "frac_recall@1": 0.7627,
+        "frac_recall@3": 0.9252,
+        "frac_recall@5": 0.9643,
+        "frac_recall@10": 0.9898,
+        "mrr": 0.915
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9857,
+          0.992
+        ]
+      }
+    },
+    "multi_page_true": {
+      "count": 2307,
+      "metrics": {
+        "hit@1": 0.7902,
+        "hit@3": 0.9519,
+        "hit@5": 0.9857,
+        "hit@10": 0.9978,
+        "frac_recall@1": 0.6831,
+        "frac_recall@3": 0.8976,
+        "frac_recall@5": 0.9538,
+        "frac_recall@10": 0.9887,
+        "mrr": 0.8744
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9805,
+          0.99
+        ]
+      }
+    },
+    "bucket_21_50": {
+      "count": 490,
+      "metrics": {
+        "hit@1": 0.8204,
+        "hit@3": 0.9347,
+        "hit@5": 0.9673,
+        "hit@10": 0.9898,
+        "frac_recall@1": 0.7084,
+        "frac_recall@3": 0.858,
+        "frac_recall@5": 0.9105,
+        "frac_recall@10": 0.9557,
+        "mrr": 0.8826
+      },
+      "ci_95": {
+        "hit@5": [
+          0.951,
+          0.9816
+        ]
+      }
+    },
+    "bucket_le_5": {
+      "count": 2802,
+      "metrics": {
+        "hit@1": 0.9201,
+        "hit@3": 0.9964,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.8513,
+        "frac_recall@3": 0.9869,
+        "frac_recall@5": 1.0,
+        "frac_recall@10": 1.0,
+        "mrr": 0.957
+      },
+      "ci_95": {
+        "hit@5": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "method": "İnce ayarlı cross-encoder (lc_2000)",
+  "model_dir": "C:\\fever_models\\lc_2000",
+  "inference_seconds": 13.3,
+  "train_meta": {
+    "run_name": "lc_2000",
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "n_claims": 2000,
+    "train_pairs": 2438,
+    "val_pairs": 3000,
+    "examples": 13501,
+    "positives": 3426,
+    "neg_per_pos": 4,
+    "epochs": 1,
+    "lr": 2e-05,
+    "batch_size": 32,
+    "max_len": 256,
+    "warmup": 0.1,
+    "prefix_title": false,
+    "seed": 42,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.3601,
+        "val_hit@5": 0.9903,
+        "val_hit@1": 0.88,
+        "val_mrr": 0.929
+      }
+    ],
+    "train_seconds": 20.3,
+    "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch_version": "2.15.0+cu132"
+  }
+}

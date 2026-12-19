@@ -1,0 +1,191 @@
+{
+  "primary_metric": "hit@5",
+  "primary_score": 0.9671,
+  "primary_ci_95": [
+    0.9631,
+    0.9708
+  ],
+  "breakdowns": {
+    "all": {
+      "count": 8079,
+      "metrics": {
+        "hit@1": 0.7422,
+        "hit@3": 0.9177,
+        "hit@5": 0.9671,
+        "hit@10": 0.9939,
+        "frac_recall@1": 0.6667,
+        "frac_recall@3": 0.8652,
+        "frac_recall@5": 0.9354,
+        "frac_recall@10": 0.9838,
+        "mrr": 0.8372
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9631,
+          0.9708
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "count": 5277,
+      "metrics": {
+        "hit@1": 0.6924,
+        "hit@3": 0.8848,
+        "hit@5": 0.9496,
+        "hit@10": 0.9907,
+        "frac_recall@1": 0.6104,
+        "frac_recall@3": 0.8129,
+        "frac_recall@5": 0.901,
+        "frac_recall@10": 0.9752,
+        "mrr": 0.7998
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9435,
+          0.9557
+        ]
+      }
+    },
+    "bucket_6_20": {
+      "count": 4787,
+      "metrics": {
+        "hit@1": 0.7029,
+        "hit@3": 0.897,
+        "hit@5": 0.9584,
+        "hit@10": 0.9937,
+        "frac_recall@1": 0.6204,
+        "frac_recall@3": 0.8263,
+        "frac_recall@5": 0.9127,
+        "frac_recall@10": 0.982,
+        "mrr": 0.8094
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9532,
+          0.9639
+        ]
+      }
+    },
+    "label_supports": {
+      "count": 4102,
+      "metrics": {
+        "hit@1": 0.766,
+        "hit@3": 0.9291,
+        "hit@5": 0.9732,
+        "hit@10": 0.9949,
+        "frac_recall@1": 0.6948,
+        "frac_recall@3": 0.8817,
+        "frac_recall@5": 0.9451,
+        "frac_recall@10": 0.986,
+        "mrr": 0.8533
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9685,
+          0.9781
+        ]
+      }
+    },
+    "multi_page_false": {
+      "count": 5772,
+      "metrics": {
+        "hit@1": 0.7826,
+        "hit@3": 0.9356,
+        "hit@5": 0.977,
+        "hit@10": 0.9967,
+        "frac_recall@1": 0.7134,
+        "frac_recall@3": 0.8894,
+        "frac_recall@5": 0.9496,
+        "frac_recall@10": 0.9882,
+        "mrr": 0.8647
+      },
+      "ci_95": {
+        "hit@5": [
+          0.973,
+          0.9804
+        ]
+      }
+    },
+    "label_refutes": {
+      "count": 3977,
+      "metrics": {
+        "hit@1": 0.7176,
+        "hit@3": 0.906,
+        "hit@5": 0.9608,
+        "hit@10": 0.993,
+        "frac_recall@1": 0.6377,
+        "frac_recall@3": 0.8482,
+        "frac_recall@5": 0.9253,
+        "frac_recall@10": 0.9815,
+        "mrr": 0.8206
+      },
+      "ci_95": {
+        "hit@5": [
+          0.955,
+          0.9666
+        ]
+      }
+    },
+    "multi_page_true": {
+      "count": 2307,
+      "metrics": {
+        "hit@1": 0.6411,
+        "hit@3": 0.873,
+        "hit@5": 0.9423,
+        "hit@10": 0.987,
+        "frac_recall@1": 0.5499,
+        "frac_recall@3": 0.8048,
+        "frac_recall@5": 0.8997,
+        "frac_recall@10": 0.9728,
+        "mrr": 0.7686
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9324,
+          0.9519
+        ]
+      }
+    },
+    "bucket_21_50": {
+      "count": 490,
+      "metrics": {
+        "hit@1": 0.5898,
+        "hit@3": 0.7653,
+        "hit@5": 0.8633,
+        "hit@10": 0.9612,
+        "frac_recall@1": 0.5119,
+        "frac_recall@3": 0.6829,
+        "frac_recall@5": 0.7874,
+        "frac_recall@10": 0.9091,
+        "mrr": 0.7051
+      },
+      "ci_95": {
+        "hit@5": [
+          0.8326,
+          0.8939
+        ]
+      }
+    },
+    "bucket_le_5": {
+      "count": 2802,
+      "metrics": {
+        "hit@1": 0.8358,
+        "hit@3": 0.9797,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.7728,
+        "frac_recall@3": 0.9637,
+        "frac_recall@5": 1.0,
+        "frac_recall@10": 1.0,
+        "mrr": 0.9078
+      },
+      "ci_95": {
+        "hit@5": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "method": "TF-IDF (1-2 Gram, Sublinear TF)"
+}

@@ -1,0 +1,191 @@
+{
+  "primary_metric": "hit@5",
+  "primary_score": 0.9642,
+  "primary_ci_95": [
+    0.9604,
+    0.9687
+  ],
+  "breakdowns": {
+    "all": {
+      "count": 8079,
+      "metrics": {
+        "hit@1": 0.746,
+        "hit@3": 0.9195,
+        "hit@5": 0.9642,
+        "hit@10": 0.9934,
+        "frac_recall@1": 0.6708,
+        "frac_recall@3": 0.8677,
+        "frac_recall@5": 0.9326,
+        "frac_recall@10": 0.9832,
+        "mrr": 0.84
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9604,
+          0.9687
+        ]
+      }
+    },
+    "sent_gt_5": {
+      "count": 5277,
+      "metrics": {
+        "hit@1": 0.6987,
+        "hit@3": 0.888,
+        "hit@5": 0.9452,
+        "hit@10": 0.99,
+        "frac_recall@1": 0.6175,
+        "frac_recall@3": 0.8174,
+        "frac_recall@5": 0.8967,
+        "frac_recall@10": 0.9743,
+        "mrr": 0.8044
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9388,
+          0.9515
+        ]
+      }
+    },
+    "bucket_6_20": {
+      "count": 4787,
+      "metrics": {
+        "hit@1": 0.708,
+        "hit@3": 0.8991,
+        "hit@5": 0.9559,
+        "hit@10": 0.9939,
+        "frac_recall@1": 0.6267,
+        "frac_recall@3": 0.8302,
+        "frac_recall@5": 0.9097,
+        "frac_recall@10": 0.9819,
+        "mrr": 0.8133
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9501,
+          0.9618
+        ]
+      }
+    },
+    "label_supports": {
+      "count": 4102,
+      "metrics": {
+        "hit@1": 0.7684,
+        "hit@3": 0.9322,
+        "hit@5": 0.9707,
+        "hit@10": 0.9944,
+        "frac_recall@1": 0.6977,
+        "frac_recall@3": 0.8852,
+        "frac_recall@5": 0.9429,
+        "frac_recall@10": 0.9852,
+        "mrr": 0.8557
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9659,
+          0.9759
+        ]
+      }
+    },
+    "multi_page_false": {
+      "count": 5772,
+      "metrics": {
+        "hit@1": 0.7907,
+        "hit@3": 0.9387,
+        "hit@5": 0.9745,
+        "hit@10": 0.996,
+        "frac_recall@1": 0.7213,
+        "frac_recall@3": 0.893,
+        "frac_recall@5": 0.9473,
+        "frac_recall@10": 0.9874,
+        "mrr": 0.87
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9702,
+          0.9782
+        ]
+      }
+    },
+    "label_refutes": {
+      "count": 3977,
+      "metrics": {
+        "hit@1": 0.7229,
+        "hit@3": 0.9065,
+        "hit@5": 0.9575,
+        "hit@10": 0.9925,
+        "frac_recall@1": 0.6431,
+        "frac_recall@3": 0.8498,
+        "frac_recall@5": 0.9219,
+        "frac_recall@10": 0.9811,
+        "mrr": 0.8237
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9512,
+          0.964
+        ]
+      }
+    },
+    "multi_page_true": {
+      "count": 2307,
+      "metrics": {
+        "hit@1": 0.6342,
+        "hit@3": 0.8717,
+        "hit@5": 0.9384,
+        "hit@10": 0.987,
+        "frac_recall@1": 0.5445,
+        "frac_recall@3": 0.8045,
+        "frac_recall@5": 0.8957,
+        "frac_recall@10": 0.9727,
+        "mrr": 0.7648
+      },
+      "ci_95": {
+        "hit@5": [
+          0.9289,
+          0.9484
+        ]
+      }
+    },
+    "bucket_21_50": {
+      "count": 490,
+      "metrics": {
+        "hit@1": 0.6082,
+        "hit@3": 0.7796,
+        "hit@5": 0.8408,
+        "hit@10": 0.951,
+        "frac_recall@1": 0.5279,
+        "frac_recall@3": 0.6916,
+        "frac_recall@5": 0.7704,
+        "frac_recall@10": 0.8997,
+        "mrr": 0.7176
+      },
+      "ci_95": {
+        "hit@5": [
+          0.8082,
+          0.8735
+        ]
+      }
+    },
+    "bucket_le_5": {
+      "count": 2802,
+      "metrics": {
+        "hit@1": 0.8351,
+        "hit@3": 0.9789,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "frac_recall@1": 0.7711,
+        "frac_recall@3": 0.9626,
+        "frac_recall@5": 1.0,
+        "frac_recall@10": 1.0,
+        "mrr": 0.9069
+      },
+      "ci_95": {
+        "hit@5": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "method": "TF-IDF (Unigram)"
+}
